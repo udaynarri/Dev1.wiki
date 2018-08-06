@@ -1,4 +1,4 @@
-# Kudu is NOT:
+###  Kudu is NOT:
 
 a file system
 an application running on HDFS
