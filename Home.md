@@ -4,15 +4,15 @@ a file system
 an application running on HDFS
 a replacement for HDFS nor for HBase
 
-# SQL access is available for Kudu tables using SQL engines written that support Kudu as the storage layer. Currently, Impala and Spark SQL provide that capability.
+###  SQL access is available for Kudu tables using SQL engines written that support Kudu as the storage layer. Currently, Impala and Spark SQL provide that capability.
 
-# spark-kudu-up-and-running
+###  spark-kudu-up-and-running
 https://github.com/mladkov/spark-kudu-up-and-running
 
 ### Schema on Read vs Schema on Write
 https://www.thomashenson.com/schema-read-vs-schema-write-explained/
 
-# Understanding Spark’s SparkConf, SparkContext, SQLContext and HiveContext
+###  Understanding Spark’s SparkConf, SparkContext, SQLContext and HiveContext
 The first step of any Spark driver application is to create a SparkContext.
 In order to create a SparkContext you should first create a SparkConf.
 The SparkConf stores configuration parameters that your Spark driver application will pass to SparkContext. 
