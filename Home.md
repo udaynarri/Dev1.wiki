@@ -32,3 +32,7 @@ http://www.openkb.info/2016/02/difference-between-spark-hivecontext.html
 https://blog.cloudera.com/blog/2017/02/up-and-running-with-apache-spark-on-apache-kudu/
 
 https://kudu.apache.org/docs/developing.html
+
+
+## RDD def in a single line
+RDD is just the way of representing dataset distributed across multiple machines, which can be operated around in parallel.
