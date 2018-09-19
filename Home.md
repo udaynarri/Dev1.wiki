@@ -36,3 +36,6 @@ https://kudu.apache.org/docs/developing.html
 
 ## RDD def in a single line
 RDD is just the way of representing dataset distributed across multiple machines, which can be operated around in parallel.
+
+## How do I store an object in ArrayList?
+https://stackoverflow.com/questions/14648224/how-do-i-store-an-object-in-arraylist
