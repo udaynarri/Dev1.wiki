@@ -39,3 +39,42 @@ RDD is just the way of representing dataset distributed across multiple machines
 
 ## How do I store an object in ArrayList?
 https://stackoverflow.com/questions/14648224/how-do-i-store-an-object-in-arraylist
+
+## Query for selecting rows with different values of single column
+SELECT * FROM table WHERE `columnName` IN ('parameter1','parameter2','parameter3');
+
+select distinct jobname, runstatus, starttime, endtime from
+jobs.job_last_run_report
+where isprod=true and jobname in ("HPM Hadoop to HANA FY18 Weekly",
+"HPM Hadoop to HANA FY17 Weekly",
+"HPM Hadoop to HANA FY16 Weekly",
+"HPM Encounter Tables Previous FY to Hive Weekly",
+"HPM Encounter Tables 2 Years Ago FY to Hive Weekly",
+"Clarity Standard Tables to Hive Daily",
+"Clarity Priority Tables to Hive Daily",
+"Clarity Long Running Tables to Hive Daily",
+"HPM Encounter Tables Current FY to Hive Weekly",
+"EntPS_PMA Tables to Hive Daily",
+"Centricity Hadoop to HANA Daily",
+"Caboodle Tables to Hive Daily",
+"Clarity Priority Tables to Kudu Daily",
+"EntPS Hadoop to HANA Eclipsys Daily",
+"Provider Flags to Flat File Weekly",
+"Press Ganey Hive Tables to Hana Daily",
+"HPM Hadoop to HANA Standard Weekly",
+"EntPS_ECL Tables to Hive Daily",
+"Centricity Priority Tables to Hive Daily",
+"EntPS_ECL Tables to Kudu Daily",
+"Press Ganey XML to Hive Daily",
+"Morrisey Tables to Hive Daily",
+"Sentry Tables to Hive Daily",
+"HPM Standard Tables to Hive Weekly",
+"HPM Standard Tables to Kudu Weekly",
+"Clarity ZC Tables to Hive Weekly",
+"Ormis Priority Tables to Hive Weekly",
+"Provider Flags to Flat File Monthly",
+"ODW Priority Tables to Kudu Weekly",
+"ODW Priority Tables to Hive Weekly",
+"Lawson Standard Tables to Hive Weekly",
+"RMS to Hive Weekly")
+order by starttime desc;
