@@ -78,3 +78,6 @@ where isprod=true and jobname in ("HPM Hadoop to HANA FY18 Weekly",
 "Lawson Standard Tables to Hive Weekly",
 "RMS to Hive Weekly")
 order by starttime desc;
+
+## why hadoop is not suitable for executing complex queries and how to handle Stream Processing with Hadoop and Sql
+https://medium.com/stream-processing/right-tool-for-the-job-why-you-shouldnt-do-stream-processing-with-mapreduce-539e180565e6
