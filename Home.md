@@ -81,3 +81,5 @@ order by starttime desc;
 
 ## why hadoop is not suitable for executing complex queries and how to handle Stream Processing with Hadoop and Sql
 https://medium.com/stream-processing/right-tool-for-the-job-why-you-shouldnt-do-stream-processing-with-mapreduce-539e180565e6
+
+### How the real time data used to be achived usinf sql(before hadoop) and what is the best way to handle realtime data
